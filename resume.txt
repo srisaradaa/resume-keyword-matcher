@@ -1,0 +1,38 @@
+Sri Saradaa K
+Chennai | srisaradaa05@gmail.com | 6380734393 | https://leetcode.com/u/srisaradaa/
+https://www.linkedin.com/in/sri-saradaa-k-26b149277/
+A highly passionate and enthusiastic final year student seeking opportunities to explore new engineering
+technologies and thereby contribute my work towards the growth of your company.
+Education
+VIT University, Vellore, B. Tech in Electronics and Communication Engineering
+CGPA: 8.06
+G. K. Shetty Vivekananda Vidyalaya Sr. Sec. School, XII Std– 86%
+G. K. Shetty Vivekananda Vidyalaya Sr. Sec. School, X Std- 94%
+Experience
+2022– 2026
+2022
+2020
+Embedded Systems Intern, CSIR-CSIO, Chennai
+• Worked with various microcontrollers, sensors, and LoRa module for hands-on project development.
+• Acquired practical experience in soldering techniques using advanced soldering stations.
+• Assisted in organizing a technical conclave, contributing to event planning and coordination.
+Projects
+June 2024
+1. Customer Feedback Dashboard with Cloud Integration
+• Developed a full-stack Customer Feedback Dashboard using Spring Boot and a cloud-hosted MySQL database
+(AWS RDS). Designed REST APIs for feedback collection, analytics, and report export (CSV/PDF), and built a
+responsive frontend with HTML, CSS, and JavaScript for real-time interaction and visualization.
+• Tech Stack: Java, Spring Boot, REST APIs, MySQL (AWS RDS), JPA/Hibernate, HTML, CSS, JavaScript
+2. Resume Keyword Matcher
+• Implemented a Python program that reads resume and job description files, processes text to remove noise, and
+calculates keyword matching percentage to assess resume suitability for a given role.
+• Tech Stack: Python, File Handling, Basic Text Processing
+Skills
+Technical Skills: Java, SQL, Python, Spring Boot, AWS, HTML, CSS, JavaScript, RESTful API, GitHub
+Soft Skills: Teamwork, Effective Communication, Problem Solving, Adaptability
+Achievements / Languages
+ELECTRA Hackathon 2024 — Organized by IEEE-EDS, VIT Vellore
+Participated in a hackathon and won the Best Women Team Award.
+Languages
+Proficient in: Tamil, English
+Beginner level: Hindi, French
