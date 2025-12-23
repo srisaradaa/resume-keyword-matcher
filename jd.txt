@@ -1,47 +1,14 @@
-Technology & Transformation: Engineering, AI & Data | PDI & CMS| 
-Analyst  
-What impact will you make? 
-Every day, your work will make an impact that matters, while you thrive in a dynamic culture of 
-inclusion, collaboration, and high performance. As the undisputed leader in professional services, 
-Deloitte is where you’ll find unrivaled opportunities to succeed and realize your full potential. 
-Deloitte is where you’ll find unrivaled opportunities to succeed and realize your full potential.  
-The Team  
-Deloitte Engineering is passionate and focused on helping clients tackle their most complex challenges 
-with cloud hosted business platforms enabling innovation, and business insights. We help our client 
-reimagining the connected enterprise to amplify value generation through businesses innovate, scale, 
-and deliver transformative value with high velocity, exceptional quality and security, predictability, 
-and maximum productivity. Learn more about our Practice.  
-Work you’ll do  
-As a Analyst in our team you’ll build and nurture positive working relationships with teams and clients 
-with the intention to exceed client expectations. You’ll:  
-• Take responsibility for own work or workstream meeting engagement/project objectives and 
-Deloitte quality standards. 
-• Develop solution using full-stack engineering, low-code/no-code and platform configuration / 
-customization on leading Marketing & Commerce products.  
-• Proactively identify workstream risks and issues; resolves them or escalates to engagement or 
-account leadership, 
-• Identify opportunities to improve the efficiency and effectiveness of key processes within a work 
-stream.  
-• Build knowledge in a sector by contributing to relevant firm initiatives and eminence, and/or by 
-attending sector conferences.  
-• Apply awareness of global trends to address client needs and enhance recommendations. 
-• Understand the impact of emerging technologies on relevant functions and processes.  
-Qualifications  
-• Ability to understand requirements and design technical solutions.  
-• Demonstrate project discipline and experience. Must be organized, focused, and driven toward 
-established deliverable dates.  
-• Ability to develop all project related documents like requirement document, system design 
-document, use cases, test plan, training manual etc.  
-• Ability to handle client deliverables.  
-• Prior experience on integration with external system will be a plus.  
-• Prior experience in cloud-based platform will be a plus.  
-• Prior experience in any hyperscaler (AWS, AZURE, GCP, OCI), Java, .Net, Full-stack engineering 
-will be a plus.  
-• Prior experience in object-oriented programming concepts will be a plus.  
-• Prior experience in core Java concepts and working experience on customization using at least one 
-of the frameworks - Struts, Spring or MVC framework will be a plus.  
-• Prior experience in development using JavaScript will be a plus.  
-• Experience with DBMS concepts and SQL will be a plus.  
-Eligibility criteria and requirements:  
-• Graduate degree (Science or Engineering) from premier institutes  
-• Willingness to travel for short- and long-term duration.
+We are looking for a Software Engineer with experience in backend development.
+
+Requirements:
+Strong knowledge of Python and Java
+Understanding of data structures and algorithms
+Experience working with REST APIs
+Familiarity with SQL databases
+Version control using Git
+Ability to write clean and maintainable code
+
+Nice to have:
+Spring Boot experience
+Basic Linux knowledge
+Problem-solving skills
